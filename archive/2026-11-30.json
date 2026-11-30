@@ -1,0 +1,78 @@
+{
+  "generated": "2026-11-30T17:25:50Z",
+  "date": "2026-11-30",
+  "removed": [
+    {
+      "id": 571888,
+      "title": "Power Apps: Model-driven applications in Business Apps in Work IQ",
+      "benefit": "Apps bouwen gaat sneller doordat AI schermen en logica genereert.",
+      "app": "powerapps",
+      "prodLabel": "Power Apps",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "November CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 562996,
+      "title": "Microsoft Copilot (Microsoft 365): Copilot-geheugen in Researcher",
+      "benefit": "Medewerkers vinden informatie en collega's sneller doordat Copilot slimmer zoekt in bedrijfsdata.",
+      "app": "copilot",
+      "prodLabel": "Copilot",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "November CY2026",
+      "status": "cancelled",
+      "statusNl": "Geannuleerd"
+    },
+    {
+      "id": 557673,
+      "title": "Microsoft Copilot (Microsoft 365): Copilot kan uw document standaard bewerken in Word",
+      "benefit": "Medewerkers werken efficiënter doordat Copilot een nieuwe AI-functie krijgt die dagelijkse taken vereenvoudigt.",
+      "app": "copilot",
+      "prodLabel": "Word",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "March CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 543241,
+      "title": "Microsoft Copilot (Microsoft 365): [Copilot Chat] Agent mode in Word enables conversational support to create, edit and refine document content from chat",
+      "benefit": "Medewerkers kunnen Copilot via een gesprek meerdere stappen achter elkaar laten uitvoeren — zonder elke stap zelf te hoeven aansturen.",
+      "app": "copilot",
+      "prodLabel": "Word",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "February CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 497135,
+      "title": "Microsoft Edge: samenvatting, vertaling en citatie worden binnenkort ondersteund door Microsoft Copilot en Microsoft 365 Copilot Chat in onze menu's",
+      "benefit": "Medewerkers krijgen Copilot-hulp direct in de browser, zonder van tabblad te wisselen.",
+      "app": "edge",
+      "prodLabel": "Edge",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "February CY2026",
+      "status": "cancelled",
+      "statusNl": "Geannuleerd"
+    },
+    {
+      "id": 117569,
+      "title": "Microsoft Purview compliance portal: eDiscovery (Premium) - CMK (Customer Managed Keys) encryption support for data at-rest in Review sets",
+      "benefit": "Juridische onderzoeken verlopen sneller door beter overzicht over bewaard materiaal.",
+      "app": "purview",
+      "prodLabel": "Purview",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "Februar",
+      "status": "unknown",
+      "statusNl": "Verwijderd uit roadmap"
+    }
+  ]
+}
