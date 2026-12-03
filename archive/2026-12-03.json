@@ -1,0 +1,162 @@
+{
+  "generated": "2026-12-03T06:09:09Z",
+  "date": "2026-12-03",
+  "removed": [
+    {
+      "id": 578864,
+      "title": "Microsoft 365 Copilot (Microsoft 365): Accounting skills",
+      "benefit": "Medewerkers werken efficienter doordat Copilot een nieuwe AI-functie krijgt die dagelijkse taken vereenvoudigt.",
+      "app": "copilot",
+      "prodLabel": "Excel",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "November CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 576605,
+      "title": "Dynamics 365 Contact Center: Boost contact center efficiency with real-time streaming analytics",
+      "benefit": "Deze update brengt een verbetering die medewerkers of beheerders direct ten goede komt.",
+      "app": "other",
+      "prodLabel": "Dynamics 365 Contact Center",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "October CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 574364,
+      "title": "Dynamics 365 Sales: Choose the data sources AI-powered Data Enrichment uses, including CRM notes",
+      "benefit": "Deze update brengt een verbetering die medewerkers of beheerders direct ten goede komt.",
+      "app": "other",
+      "prodLabel": "Dynamics 365 Sales",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "October CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 571299,
+      "title": "Microsoft Teams: Ask Copilot from Search on Mobile",
+      "benefit": "Samenwerken en communiceren via Teams wordt eenvoudiger met deze update.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "November CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 569424,
+      "title": "Excel: Excel canvas",
+      "benefit": "Spreadsheetanalyses die vroeger uren kostten zijn straks een kwestie van minuten.",
+      "app": "excel",
+      "prodLabel": "Excel",
+      "action": "user",
+      "actionLabel": "Medewerker kan instellen",
+      "release": "September CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 565027,
+      "title": "SharePoint: Agent Toegang Inzichten heatmap voor SharePoint en OneDrive sites",
+      "benefit": "Admins kunnen nu sneller zien waar er veel activiteit is en waar mogelijk ongebruikelijke toegang plaatsvindt, wat helpt bij het verbeteren van de beveiliging.",
+      "app": "sharepoint",
+      "prodLabel": "OneDrive",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "July CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 547835,
+      "title": "Microsoft Purview: Preventie van gegevensverlies op eindpunten - Op broncontext gebaseerde bestandsbeveiliging voor eindpunt",
+      "benefit": "De beveiliging en naleving van bedrijfsdata wordt verbeterd met minder handmatig werk.",
+      "app": "purview",
+      "prodLabel": "Purview",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "February CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 516575,
+      "title": "Outlook: Beheer je inbox onderweg met Copilot stem voor Outlook mobiel",
+      "benefit": "Medewerkers kunnen nu eenvoudiger hun ongelezen e-mails beheren via spraakopdrachten, wat tijd bespaart en de efficiëntie verhoogt.",
+      "app": "outlook",
+      "prodLabel": "Outlook",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "April CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 502540,
+      "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] [DevX] Compliance-gevoeligheidslabels voor aangepaste connectoren",
+      "benefit": "Medewerkers werken efficiënter doordat Copilot een nieuwe AI-functie krijgt die dagelijkse taken vereenvoudigt.",
+      "app": "copilot",
+      "prodLabel": "Copilot",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "December CY2025",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 502537,
+      "title": "Microsoft Copilot (Microsoft 365): [Copilot-uitbreidbaarheid] Graph API-verbeteringen voor betere relevantie en UX",
+      "benefit": "Medewerkers werken efficiënter doordat Copilot een nieuwe AI-functie krijgt die dagelijkse taken vereenvoudigt.",
+      "app": "copilot",
+      "prodLabel": "Copilot",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "December CY2025",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 498914,
+      "title": "Outlook: nieuwe ervaring voor het plannen en maken van evenementen",
+      "benefit": "Vergaderingen plannen gaat sneller doordat agenda's van collega's direct zichtbaar zijn.",
+      "app": "outlook",
+      "prodLabel": "Teams",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "October CY2025",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 483489,
+      "title": "Outlook: Agenda-ondersteuning voor het kopiëren, knippen en plakken van evenementen en afspraken",
+      "benefit": "Vergaderingen plannen gaat sneller doordat agenda's van collega's direct zichtbaar zijn.",
+      "app": "outlook",
+      "prodLabel": "Outlook",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "October CY2025",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 486838,
+      "title": "Outlook: Rastertoetsenbordnavigatie in kalendermaandweergave via pijltoetsen in de nieuwe Outlook voor Windows en Web",
+      "benefit": "Vergaderingen plannen gaat sneller doordat agenda's van collega's direct zichtbaar zijn.",
+      "app": "outlook",
+      "prodLabel": "Outlook",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "September CY2025",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    }
+  ]
+}
