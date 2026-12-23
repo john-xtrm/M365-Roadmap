@@ -1,0 +1,114 @@
+{
+  "generated": "2026-12-23T13:48:43Z",
+  "date": "2026-12-23",
+  "removed": [
+    {
+      "id": 577899,
+      "title": "Dynamics 365 Sales: Customer Context",
+      "benefit": "Deze update brengt een verbetering die medewerkers of beheerders direct ten goede komt.",
+      "app": "other",
+      "prodLabel": "Dynamics 365 Sales",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "January CY2027",
+      "status": "cancelled",
+      "statusNl": "Geannuleerd"
+    },
+    {
+      "id": 579859,
+      "title": "Microsoft Teams: Real-time queue metrics in the Queues app on Mobile",
+      "benefit": "Samenwerken en communiceren via Teams wordt eenvoudiger met deze update.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "user",
+      "actionLabel": "Medewerker kan instellen",
+      "release": "December CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 578859,
+      "title": "Microsoft Teams: Copilot in the Queues app on Mobile",
+      "benefit": "Samenwerken en communiceren via Teams wordt eenvoudiger met deze update.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "user",
+      "actionLabel": "Medewerker kan instellen",
+      "release": "December CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 578858,
+      "title": "Microsoft Teams: Shared call history in the Queues app on Mobile",
+      "benefit": "Samenwerken en communiceren via Teams wordt eenvoudiger met deze update.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "December CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 578871,
+      "title": "Microsoft Teams: Intelligent call recap for call queue calls on Mobile",
+      "benefit": "Medewerkers die een vergadering gemist hebben lezen de samenvatting in plaats van de volledige opname terug te kijken.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "user",
+      "actionLabel": "Medewerker kan instellen",
+      "release": "December CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 578867,
+      "title": "Microsoft Teams: Automatic recording indicator for call queue calls on Mobile",
+      "benefit": "Vergaderingen worden automatisch getranscribeerd, wat terugzoeken eenvoudiger maakt.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "December CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 571298,
+      "title": "Microsoft Teams: Customize blocked file extensions for Weaponizable File Protection",
+      "benefit": "Samenwerken en communiceren via Teams wordt eenvoudiger met deze update.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "December CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 570468,
+      "title": "Microsoft Teams: Automatic recording and transcription choices align with admin policies",
+      "benefit": "Vergaderingen verlopen gestructureerder en medewerkers besteden minder tijd aan notuleren of terugzoeken.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "November CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 569447,
+      "title": "Microsoft Teams: Breakout room support on Teams Rooms on Android",
+      "benefit": "Vergaderzalen worden beter benut en medewerkers reserveren ruimtes eenvoudiger.",
+      "app": "teams",
+      "prodLabel": "Teams",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "December CY2026",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    }
+  ]
+}
