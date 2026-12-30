@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-30T14:14:01Z",
+  "date": "2026-12-30",
+  "removed": [
+    {
+      "id": 558565,
+      "title": "Microsoft Purview: Dataverliespreventie – Inline DLP voor prompts voor Microsoft Foundry-apps en agents",
+      "benefit": "Beheerders kunnen nu beter zorgen voor de bescherming van gevoelige informatie in apps, wat het risico op dataverlies vermindert. Dit maakt het voor medewerkers veiliger om met gevoelige gegevens te werken.",
+      "app": "purview",
+      "prodLabel": "Purview",
+      "action": "admin",
+      "actionLabel": "IT-beheerder actie vereist",
+      "release": "October CY2026",
+      "status": "cancelled",
+      "statusNl": "Geannuleerd"
+    },
+    {
+      "id": 513284,
+      "title": "Microsoft Copilot (Microsoft 365): Microsoft 365 Copilot-integratie inschakelen met SharePoint Server",
+      "benefit": "Medewerkers kunnen eenvoudiger en sneller bedrijfsdocumenten vinden en beheren, wat de efficiëntie verhoogt.",
+      "app": "copilot",
+      "prodLabel": "Copilot",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "December CY2025",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    },
+    {
+      "id": 515161,
+      "title": "Microsoft Copilot (Microsoft 365): [Copilot-uitbreidbaarheid] Klanten kunnen M365 Copilot verbinden met PagerDuty voor toegang tot escalatiebeleid en oproepschema's met Copilot Connector",
+      "benefit": "Medewerkers werken efficiënter doordat Copilot een nieuwe AI-functie krijgt die dagelijkse taken vereenvoudigt.",
+      "app": "copilot",
+      "prodLabel": "Copilot",
+      "action": "none",
+      "actionLabel": "Automatisch beschikbaar",
+      "release": "December CY2025",
+      "status": "launched",
+      "statusNl": "Beschikbaar"
+    }
+  ]
+}
